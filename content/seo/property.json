@@ -1,0 +1,26 @@
+{
+  "title": "Property details · Arcadia Estates",
+  "description": "Full details, photos, features and location of a property listed by Arcadia Estates in Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#081426\">"
+  ]
+}

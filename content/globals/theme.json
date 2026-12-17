@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#4f46e5",
+    "primaryContrast": "#ffffff",
+    "background": "#f6f4ef",
+    "surface": "#f6f7fb",
+    "surfaceAlt": "#eceef6",
+    "text": "#0d1724",
+    "muted": "#66707e",
+    "border": "rgba(13, 23, 36, 0.1)"
+  },
+  "fonts": {
+    "heading": "'\"Playfair Display\"', serif",
+    "body": "'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

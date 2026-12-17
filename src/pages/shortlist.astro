@@ -1,0 +1,380 @@
+---
+// Migrated from shortlist.html. Texts, links and images live in content/data/shortlist.json.
+import data from '../../content/data/shortlist.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/shortlist.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {},
+    bodyAttrs: {"id":"top"},
+    styles: ["https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap","/assets/css/style.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { navy: "#081426", gold: "#c9a961" },
+          fontFamily: {
+            sans: ["Manrope", "system-ui", "sans-serif"],
+            display: ['"Playfair Display"', "serif"]
+          }
+        }
+      }
+    };
+  </script>
+    <script is:inline src="https://unpkg.com/lucide@latest"></script>
+  </Fragment>
+
+  <a {...cms.field('link1', 'link', { class: "skip-link" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+  
+  <header class="site-header" id="siteNav">
+    <div class="shell">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="/" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 27V13.5L16 4l11 9.5V27"></path>
+              <path d="M12 27v-8.5h8V27"></path>
+              <path d="M5 27h22"></path>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span data-brand="" {...cms.field('text1', 'text', { class: "brand-name" })}>{cms.text('text1')}</span>
+            <span {...cms.field('text2', 'text', { class: "brand-sub" })}>{cms.text('text2')}</span>
+          </span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <a {...cms.field('link2', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+          <a {...cms.field('link3', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+          <a {...cms.field('link4', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+          <a {...cms.field('link5', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+          <a {...cms.field('link6', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link6.text')}</span></a>
+          <a {...cms.field('link7', 'link', { class: "nav-link" })}><span data-cms-text>{cms.text('link7.text')}</span></a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="icon-btn" type="button" data-drawer-open="" aria-label="Open shortlist" aria-haspopup="dialog">
+            <i data-lucide="heart" aria-hidden="true"></i>
+            <span data-shortlist-count="" aria-live="polite" {...cms.field('text3', 'text', { class: "cart-count is-empty" })}>{cms.text('text3')}</span>
+          </button>
+          <a {...cms.field('link8', 'link', { class: "btn btn-gold" })}>
+            <i data-lucide="search" aria-hidden="true"></i> <span data-cms-text>{cms.text('link8.text')}</span> </a>
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+            <i data-lucide="menu" aria-hidden="true"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="shortlistDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" inert="">
+    <div class="drawer-head">
+      <h2 id="drawerTitle"><span {...cms.field('text4', 'text')}>{cms.text('text4')}</span> <span id="drawerCount" {...cms.field('text5', 'text', { class: "pill" })}>{cms.text('text5')}</span></h2>
+      <button class="drawer-close" type="button" data-drawer-close="" aria-label="Close shortlist">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-empty" id="drawerEmpty">
+        <div class="drawer-empty__icon"><i data-lucide="heart" aria-hidden="true"></i></div>
+        <h3 {...cms.field('text6', 'text')}>{cms.text('text6')}</h3>
+        <p {...cms.field('text7', 'text')}>{cms.text('text7')}</p>
+        <a {...cms.field('link9', 'link', { class: "btn btn-gold btn-sm" })}><span data-cms-text>{cms.text('link9.text')}</span></a>
+      </div>
+      <ul class="drawer-items" id="drawerItems"></ul>
+    </div>
+    <div class="drawer-foot" id="drawerFooter" hidden="">
+      <div class="drawer-foot__row">
+        <span {...cms.field('text8', 'text')}>{cms.text('text8')}</span>
+        <button type="button" data-shortlist-clear="" {...cms.field('text9', 'text', { class: "drawer-clear" })}>{cms.text('text9')}</button>
+      </div>
+      <a {...cms.field('link10', 'link', { class: "btn btn-wa btn-block" })}>
+        <i data-lucide="send" aria-hidden="true"></i> <span data-cms-text>{cms.text('link10.text')}</span> </a>
+    </div>
+  </aside>
+
+  <main id="main">
+    
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a {...cms.field('link11', 'link')}><span data-cms-text>{cms.text('link11.text')}</span></a>
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+          <span {...cms.field('text10', 'text')}>{cms.text('text10')}</span>
+        </nav>
+        <h1 {...cms.field('text11', 'text')}>{cms.text('text11')}</h1>
+        <p {...cms.field('text12', 'text')}>{cms.text('text12')}</p>
+      </div>
+    </section>
+
+    
+    <section class="section section--paper" style="padding:0 0 90px">
+      <div class="shell">
+        <div class="enquiry-layout" id="enquiryMain">
+          
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2 {...cms.field('text13', 'text')}>{cms.text('text13')}</h2>
+                <p {...cms.field('text14', 'text')}>{cms.text('text14')}</p>
+              </div>
+              <a {...cms.field('link12', 'link', { class: "panel-link" })}><i data-lucide="plus" aria-hidden="true"></i> <span data-cms-text>{cms.text('link12.text')}</span></a>
+            </div>
+
+            <div class="enquiry-empty" id="enquiryEmpty">
+              <div class="enquiry-empty__icon"><i data-lucide="heart" aria-hidden="true"></i></div>
+              <h3 {...cms.field('text15', 'text')}>{cms.text('text15')}</h3>
+              <p {...cms.field('text16', 'text')}>{cms.text('text16')}</p>
+              <a {...cms.field('link13', 'link', { class: "btn btn-gold btn-sm" })}><i data-lucide="search" aria-hidden="true"></i> <span data-cms-text>{cms.text('link13.text')}</span></a>
+            </div>
+
+            <ul class="enquiry-list" id="enquiryList" aria-live="polite"></ul>
+
+            <div class="summary" id="enquirySummary">
+              <span><strong id="summaryCount" {...cms.field('text17', 'text')}>{cms.text('text17')}</strong> <span {...cms.field('text18', 'text')}>{cms.text('text18')}</span></span>
+              <span {...cms.field('text19', 'text')}>{cms.text('text19')}</span>
+            </div>
+          </div>
+
+          
+          <div class="panel" id="enquiryFormPanel">
+            <div class="panel-head">
+              <div>
+                <h2 {...cms.field('text20', 'text')}>{cms.text('text20')}</h2>
+                <p {...cms.field('text21', 'text')}>{cms.text('text21')}</p>
+              </div>
+            </div>
+
+            <form class="enquiry-form" id="enquiryForm" novalidate="">
+              <div class="field">
+                <label for="enqName" {...cms.field('text22', 'text')}>{cms.text('text22')}</label>
+                <input type="text" id="enqName" name="name" autocomplete="name" placeholder="e.g. Ayesha Karim" required="" />
+                <p class="field-error" id="err-name"></p>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="enqPhone" {...cms.field('text23', 'text')}>{cms.text('text23')}</label>
+                  <input type="tel" id="enqPhone" name="phone" autocomplete="tel" placeholder="01XXXXXXXXX" inputmode="tel" required="" />
+                  <p class="field-error" id="err-phone"></p>
+                </div>
+                <div class="field">
+                  <label for="enqEmail"><span {...cms.field('text24', 'text')}>{cms.text('text24')}</span> <span {...cms.field('text25', 'text', { class: "opt" })}>{cms.text('text25')}</span></label>
+                  <input type="email" id="enqEmail" name="email" autocomplete="email" placeholder="you@example.com" />
+                  <p class="field-error" id="err-email"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="enqVisit"><span {...cms.field('text26', 'text')}>{cms.text('text26')}</span> <span {...cms.field('text27', 'text', { class: "opt" })}>{cms.text('text27')}</span></label>
+                  <input type="datetime-local" id="enqVisit" name="visit" />
+                  <p class="field-error" id="err-visit"></p>
+                </div>
+                <div class="field">
+                  <label for="enqBudget"><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span> <span {...cms.field('text29', 'text', { class: "opt" })}>{cms.text('text29')}</span></label>
+                  <select id="enqBudget" name="budget">
+                    <option value="" {...cms.field('text30', 'text')}>{cms.text('text30')}</option>
+                    <option value="under-50-lakh" {...cms.field('text31', 'text')}>{cms.text('text31')}</option>
+                    <option value="50-lakh-1-crore" {...cms.field('text32', 'text')}>{cms.text('text32')}</option>
+                    <option value="1-3-crore" {...cms.field('text33', 'text')}>{cms.text('text33')}</option>
+                    <option value="3-crore-plus" {...cms.field('text34', 'text')}>{cms.text('text34')}</option>
+                    <option value="rental" {...cms.field('text35', 'text')}>{cms.text('text35')}</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="enqNote"><span {...cms.field('text36', 'text')}>{cms.text('text36')}</span> <span {...cms.field('text37', 'text', { class: "opt" })}>{cms.text('text37')}</span></label>
+                <textarea id="enqNote" name="note" placeholder="Family size, move-in date, must-have features…"></textarea>
+              </div>
+
+              <p class="form-note" id="formNote"></p>
+
+              <button class="btn btn-wa btn-block" id="enquirySubmit" type="submit">
+                <i data-lucide="send" aria-hidden="true"></i> <span {...cms.field('text38', 'text')}>{cms.text('text38')}</span> </button>
+
+              <p {...cms.field('text39', 'text', { class: "form-legal" })}>{cms.text('text39')}</p>
+            </form>
+
+            <div class="saved-row" id="savedRow" hidden="">
+              <span><i data-lucide="shield-check" aria-hidden="true"></i> <span {...cms.field('text40', 'text')}>{cms.text('text40')}</span></span>
+              <button type="button" id="clearSaved" {...cms.field('text41', 'text')}>{cms.text('text41')}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section--paper" id="enquirySuccess" style="padding-top:40px" hidden="">
+      <div class="shell">
+        <div class="enquiry-success">
+          <div class="success-icon"><i data-lucide="check" aria-hidden="true"></i></div>
+          <h2 {...cms.field('text42', 'text')}>{cms.text('text42')}</h2>
+          <p> <span {...cms.field('text43', 'text')}>{cms.text('text43')}</span> <strong id="successCount" {...cms.field('text44', 'text')}>{cms.text('text44')}</strong> <span {...cms.field('text45', 'text')}>{cms.text('text45')}</span> </p>
+          <div class="success-note">
+            <i data-lucide="info" aria-hidden="true"></i>
+            <span {...cms.field('text46', 'text')}>{cms.text('text46')}</span>
+          </div>
+          <div class="success-actions">
+            <a id="successWa" {...cms.field('link14', 'link', { class: "btn btn-wa" })}>
+              <i data-lucide="message-circle" aria-hidden="true"></i> <span data-cms-text>{cms.text('link14.text')}</span> </a>
+            <button class="btn btn-outline" id="sendAnother" type="button">
+              <i data-lucide="rotate-ccw" aria-hidden="true"></i> <span {...cms.field('text47', 'text')}>{cms.text('text47')}</span> </button>
+            <a {...cms.field('link15', 'link', { class: "btn btn-navy" })}>
+              <i data-lucide="search" aria-hidden="true"></i> <span data-cms-text>{cms.text('link15.text')}</span> </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="footer" id="contact">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 27V13.5L16 4l11 9.5V27"></path>
+                <path d="M12 27v-8.5h8V27"></path>
+                <path d="M5 27h22"></path>
+              </svg>
+            </span>
+            <span class="brand-copy">
+              <span data-brand="" {...cms.field('text48', 'text', { class: "brand-name" })}>{cms.text('text48')}</span>
+              <span {...cms.field('text49', 'text', { class: "brand-sub" })}>{cms.text('text49')}</span>
+            </span>
+          </a>
+          <p {...cms.field('text50', 'text')}>{cms.text('text50')}</p>
+          <div class="footer-socials">
+            <a class="footer-social" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.2c0-.9.3-1.5 1.6-1.5H16.5V5.1C16.1 5 15.2 5 14.2 5c-2.5 0-4.2 1.5-4.2 4.2V11H7.5v3H10v7h3.5Z" fill="currentColor" stroke="none"></path></svg></a>
+            <a class="footer-social" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="3.6"></circle><circle cx="16.9" cy="7.1" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+            <a class="footer-social" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4"></rect><path d="m10.6 9.4 4.6 2.6-4.6 2.6Z" fill="currentColor" stroke="none"></path></svg></a>
+            <a class="footer-social" href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3.5"></rect><path d="M8 11v5"></path><path d="M8 8.1v.1"></path><path d="M12 16v-2.7a2.2 2.2 0 0 1 4.4 0V16"></path></svg></a>
+            <a class="footer-social" href="#" data-wa="Hi, I found you on your website." aria-label="WhatsApp"><i data-lucide="message-circle" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 {...cms.field('text51', 'text')}>{cms.text('text51')}</h4>
+          <div class="footer-links">
+            <a {...cms.field('link16', 'link')}><span data-cms-text>{cms.text('link16.text')}</span></a>
+            <a {...cms.field('link17', 'link')}><span data-cms-text>{cms.text('link17.text')}</span></a>
+            <a {...cms.field('link18', 'link')}><span data-cms-text>{cms.text('link18.text')}</span></a>
+            <a {...cms.field('link19', 'link')}><span data-cms-text>{cms.text('link19.text')}</span></a>
+            <a {...cms.field('link20', 'link')}><span data-cms-text>{cms.text('link20.text')}</span></a>
+            <a {...cms.field('link21', 'link')}><span data-cms-text>{cms.text('link21.text')}</span></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 {...cms.field('text52', 'text')}>{cms.text('text52')}</h4>
+          <div class="footer-links">
+            <a {...cms.field('link22', 'link')}><span data-cms-text>{cms.text('link22.text')}</span></a>
+            <a {...cms.field('link23', 'link')}><span data-cms-text>{cms.text('link23.text')}</span></a>
+            <a {...cms.field('link24', 'link')}><span data-cms-text>{cms.text('link24.text')}</span></a>
+            <a {...cms.field('link25', 'link')}><span data-cms-text>{cms.text('link25.text')}</span></a>
+            <a {...cms.field('link26', 'link')}><span data-cms-text>{cms.text('link26.text')}</span></a>
+            <a data-wa="Hi, I'd like to list my property." {...cms.field('link27', 'link')}><span data-cms-text>{cms.text('link27.text')}</span></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 {...cms.field('text53', 'text')}>{cms.text('text53')}</h4>
+          <div class="footer-links">
+            <a {...cms.field('link28', 'link')}><span data-cms-text>{cms.text('link28.text')}</span></a>
+            <a {...cms.field('link29', 'link')}><span data-cms-text>{cms.text('link29.text')}</span></a>
+            <a {...cms.field('link30', 'link')}><span data-cms-text>{cms.text('link30.text')}</span></a>
+            <a {...cms.field('link31', 'link')}><span data-cms-text>{cms.text('link31.text')}</span></a>
+            <a {...cms.field('link32', 'link')}><span data-cms-text>{cms.text('link32.text')}</span></a>
+            <a {...cms.field('link33', 'link')}><span data-cms-text>{cms.text('link33.text')}</span></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 {...cms.field('text54', 'text')}>{cms.text('text54')}</h4>
+          <div class="footer-links" style="margin-bottom:18px">
+            <a {...cms.field('link34', 'link')}><span data-cms-text>{cms.text('link34.text')}</span></a>
+            <a {...cms.field('link35', 'link')}><span data-cms-text>{cms.text('link35.text')}</span></a>
+            <a {...cms.field('link36', 'link')}><span data-cms-text>{cms.text('link36.text')}</span></a>
+            <a {...cms.field('link37', 'link')}><span data-cms-text>{cms.text('link37.text')}</span></a>
+            <a {...cms.field('link38', 'link')}><span data-cms-text>{cms.text('link38.text')}</span></a>
+          </div>
+          <ul class="footer-contact">
+            <li><i data-lucide="message-circle" aria-hidden="true"></i><a href="#" data-wa="Hi, I'd like to speak with an agent." data-wa-number=""></a></li>
+            <li><i data-lucide="mail" aria-hidden="true"></i><a data-email="" {...cms.field('link39', 'link')}><span data-cms-text>{cms.text('link39.text')}</span></a></li>
+            <li><i data-lucide="map-pin" aria-hidden="true"></i><span data-address="" {...cms.field('text55', 'text')}>{cms.text('text55')}</span></li>
+            <li><i data-lucide="clock" aria-hidden="true"></i><span data-hours="" {...cms.field('text56', 'text')}>{cms.text('text56')}</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-steps" id="how-it-works">
+        <div class="footer-step">
+          <span {...cms.field('text57', 'text', { class: "footer-step__num" })}>{cms.text('text57')}</span>
+          <span><strong {...cms.field('text58', 'text')}>{cms.text('text58')}</strong><span {...cms.field('text59', 'text')}>{cms.text('text59')}</span></span>
+        </div>
+        <div class="footer-step">
+          <span {...cms.field('text60', 'text', { class: "footer-step__num" })}>{cms.text('text60')}</span>
+          <span><strong {...cms.field('text61', 'text')}>{cms.text('text61')}</strong><span {...cms.field('text62', 'text')}>{cms.text('text62')}</span></span>
+        </div>
+        <div class="footer-step">
+          <span {...cms.field('text63', 'text', { class: "footer-step__num" })}>{cms.text('text63')}</span>
+          <span><strong {...cms.field('text64', 'text')}>{cms.text('text64')}</strong><span {...cms.field('text65', 'text')}>{cms.text('text65')}</span></span>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <div>
+          <h3 {...cms.field('text66', 'text')}>{cms.text('text66')}</h3>
+          <p {...cms.field('text67', 'text')}>{cms.text('text67')}</p>
+        </div>
+        <a data-wa="Hi, please send me new property listings on WhatsApp. My preferred area and budget are:" {...cms.field('link40', 'link', { class: "btn btn-gold" })}>
+          <i data-lucide="message-circle" aria-hidden="true"></i> <span data-cms-text>{cms.text('link40.text')}</span> </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year="" {...cms.field('text68', 'text')}>{cms.text('text68')}</span> <span data-brand="" {...cms.field('text69', 'text')}>{cms.text('text69')}</span><span {...cms.field('text70', 'text')}>{cms.text('text70')}</span></span>
+        <div class="footer-legal">
+          <a {...cms.field('link41', 'link')}><span data-cms-text>{cms.text('link41.text')}</span></a>
+          <a {...cms.field('link42', 'link')}><span data-cms-text>{cms.text('link42.text')}</span></a>
+          <a {...cms.field('link43', 'link')}><span data-cms-text>{cms.text('link43.text')}</span></a>
+          <a {...cms.field('link44', 'link')}><span data-cms-text>{cms.text('link44.text')}</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+  <a class="wa-bubble" href="#" data-wa="Hi, I am looking for a property" aria-label="Chat with an agent on WhatsApp" target="_blank" rel="noopener">
+    <i data-lucide="message-circle" aria-hidden="true"></i>
+    <span {...cms.field('text71', 'text', { class: "wa-tip" })}>{cms.text('text71')}</span>
+  </a>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script is:inline src="/assets/js/config.js"></script>
+  <script is:inline src="/assets/js/properties.js"></script>
+  <script is:inline src="/assets/js/shortlist.js"></script>
+  <script is:inline src="/assets/js/enquiry.js"></script>
+
+
+
+</BaseLayout>

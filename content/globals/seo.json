@@ -1,0 +1,10 @@
+{
+  "siteName": "Arcadia Estates",
+  "titleTemplate": "%s · Arcadia Estates",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Arcadia Estates",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

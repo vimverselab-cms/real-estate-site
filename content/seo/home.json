@@ -1,0 +1,26 @@
+{
+  "title": "Arcadia Estates — Buy, Rent & Invest in Dhaka",
+  "description": "Browse verified apartments, houses, plots and commercial spaces for sale and rent in Dhaka. Shortlist your favourites and enquire directly on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#081426\">"
+  ]
+}

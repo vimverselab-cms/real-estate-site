@@ -1,0 +1,381 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Arcadia Estates",
+  "text2": "Dhaka · Since 2012",
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Agents",
+    "href": "/#agents",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link8": {
+    "text": "Browse listings",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Your shortlist",
+  "text5": "0",
+  "text6": "Nothing saved yet",
+  "text7": "Tap the heart on any property to keep it here and send one enquiry for all of them.",
+  "link9": {
+    "text": "Browse properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "All prices in BDT · no hidden fees",
+  "text9": "Clear all",
+  "link10": {
+    "text": "Send enquiry",
+    "href": "/shortlist",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Your enquiry",
+  "text11": "One message. Every property you liked.",
+  "text12": "Check your shortlist, add your details once, and send it straight to an agent on WhatsApp. No account, no forms lost in an inbox.",
+  "text13": "Your shortlist",
+  "text14": "These are the properties included in your message.",
+  "link12": {
+    "text": "Add more",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Your shortlist is empty",
+  "text16": "Save a few properties with the heart button, then come back here to send one enquiry.",
+  "link13": {
+    "text": "Browse properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "0 properties",
+  "text18": "in this enquiry",
+  "text19": "No agency fee until you close",
+  "text20": "Your details",
+  "text21": "We'll use these to reply on WhatsApp.",
+  "text22": "Full name",
+  "text23": "Mobile number",
+  "text24": "Email",
+  "text25": "(optional)",
+  "text26": "Preferred visit",
+  "text27": "(optional)",
+  "text28": "Budget",
+  "text29": "(optional)",
+  "text30": "Not sure yet",
+  "text31": "Under ৳50 Lakh",
+  "text32": "৳50 Lakh – ৳1 Crore",
+  "text33": "৳1 – ৳3 Crore",
+  "text34": "৳3 Crore +",
+  "text35": "Monthly rental",
+  "text36": "Anything we should know?",
+  "text37": "(optional)",
+  "text38": "Send enquiry on WhatsApp",
+  "text39": "This opens WhatsApp with your message ready to send — nothing is sent until you press send there. Your details are saved on this device only.",
+  "text40": "Saved details found on this device",
+  "text41": "Clear saved details",
+  "text42": "Your enquiry is ready",
+  "text43": "We opened WhatsApp with your details and",
+  "text44": "0",
+  "text45": "shortlisted properties. Press send inside WhatsApp and an agent will reply — usually within a few minutes during office hours.",
+  "text46": "Nothing has been sent until you press send in WhatsApp. Your contact details stay saved on this device for next time.",
+  "link14": {
+    "text": "Reopen WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text47": "Back to shortlist",
+  "link15": {
+    "text": "Keep browsing",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text48": "Arcadia Estates",
+  "text49": "Dhaka · Since 2012",
+  "text50": "A boutique property desk helping families and businesses buy, rent and manage property across Dhaka — with verified paperwork and one honest point of contact.",
+  "text51": "Quick links",
+  "link16": {
+    "text": "All properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "For sale",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "For rent",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "EMI calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Our agents",
+    "href": "/#agents",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "About us",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "Property types",
+  "link22": {
+    "text": "Apartments",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Houses & villas",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Plots & land",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Commercial spaces",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Property management",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "List your property",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "Popular locations",
+  "link28": {
+    "text": "Gulshan",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Banani",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Dhanmondi",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Uttara",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Bashundhara",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Purbachal",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "Help & contact",
+  "link34": {
+    "text": "How it works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Buying guide",
+    "href": "/#testimonials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Renting guide",
+    "href": "/#testimonials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Terms & privacy",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "hello@arcadiaestates.com",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text55": "House 12, Road 7, Gulshan 1, Dhaka 1212",
+  "text56": "Sat – Thu · 9:00 AM – 8:00 PM",
+  "text57": "1",
+  "text58": "Browse & filter",
+  "text59": "Find properties that fit your budget and area.",
+  "text60": "2",
+  "text61": "Shortlist favourites",
+  "text62": "Save them with the heart button — no account needed.",
+  "text63": "3",
+  "text64": "Enquire on WhatsApp",
+  "text65": "One message with every property you liked.",
+  "text66": "Get new listings on WhatsApp",
+  "text67": "Tell us your area and budget — we'll send only the matches, roughly twice a week.",
+  "link40": {
+    "text": "Join the list",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text68": "2026",
+  "text69": "Arcadia Estates",
+  "text70": ". All rights reserved.",
+  "link41": {
+    "text": "Privacy policy",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "Terms of service",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "Cookie notice",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link44": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text71": "Chat with an agent"
+}

@@ -1,0 +1,401 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Arcadia Estates",
+  "text2": "Dhaka · Since 2012",
+  "link2": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Agents",
+    "href": "/#agents",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link8": {
+    "text": "Browse listings",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Your shortlist",
+  "text5": "0",
+  "text6": "Nothing saved yet",
+  "text7": "Tap the heart on any property to keep it here and send one enquiry for all of them.",
+  "link9": {
+    "text": "Browse properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "All prices in BDT · no hidden fees",
+  "text9": "Clear all",
+  "link10": {
+    "text": "Send enquiry",
+    "href": "/shortlist",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Details",
+  "text11": "For Sale",
+  "text12": "Loading property…",
+  "text13": "Dhaka",
+  "text14": "Ref —",
+  "image1": {
+    "src": "/assets/img/placeholder.svg",
+    "alt": "Property photo",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text15": "1 / 1",
+  "text16": "Click to expand",
+  "text17": "Asking price",
+  "text18": "For Sale",
+  "link13": {
+    "text": "Enquire on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text19": "Add to shortlist",
+  "text20": "Request a visit",
+  "text21": "Preferred date & time",
+  "text22": "Send visit request",
+  "link14": {
+    "text": "Ask a question",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text23": "SR",
+  "text24": "Sadia Rahman",
+  "text25": "Senior Sales Consultant",
+  "text26": "Title documents checked by our legal team. No agency fee until you close.",
+  "text27": "About this property",
+  "text28": "Loading description…",
+  "text29": "Features & amenities",
+  "text30": "Location & surroundings",
+  "text31": "Ownership documents verified",
+  "text32": "You may also like",
+  "text33": "Similar properties",
+  "text34": "Matched on location, type and price range.",
+  "link15": {
+    "text": "View all listings",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "We couldn't find that property",
+  "text36": "The link may be out of date, or the property has been taken off the market. The rest of the collection is still here.",
+  "link16": {
+    "text": "Browse all properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Ask an agent",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "Arcadia Estates",
+  "text38": "Dhaka · Since 2012",
+  "text39": "A boutique property desk helping families and businesses buy, rent and manage property across Dhaka — with verified paperwork and one honest point of contact.",
+  "text40": "Quick links",
+  "link18": {
+    "text": "All properties",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "For sale",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "For rent",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "EMI calculator",
+    "href": "/#calculator",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Our agents",
+    "href": "/#agents",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "About us",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Property types",
+  "link24": {
+    "text": "Apartments",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Houses & villas",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Plots & land",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Commercial spaces",
+    "href": "/#properties",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Property management",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "List your property",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "Popular locations",
+  "link30": {
+    "text": "Gulshan",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Banani",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Dhanmondi",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Uttara",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Bashundhara",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Purbachal",
+    "href": "/#locations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text43": "Help & contact",
+  "link36": {
+    "text": "How it works",
+    "href": "/#how-it-works",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Buying guide",
+    "href": "/#testimonials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Renting guide",
+    "href": "/#testimonials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Terms & privacy",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "hello@arcadiaestates.com",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "House 12, Road 7, Gulshan 1, Dhaka 1212",
+  "text45": "Sat – Thu · 9:00 AM – 8:00 PM",
+  "text46": "1",
+  "text47": "Browse & filter",
+  "text48": "Find properties that fit your budget and area.",
+  "text49": "2",
+  "text50": "Shortlist favourites",
+  "text51": "Save them with the heart button — no account needed.",
+  "text52": "3",
+  "text53": "Enquire on WhatsApp",
+  "text54": "One message with every property you liked.",
+  "text55": "Get new listings on WhatsApp",
+  "text56": "Tell us your area and budget — we'll send only the matches, roughly twice a week.",
+  "link42": {
+    "text": "Join the list",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text57": "2026",
+  "text58": "Arcadia Estates",
+  "text59": ". All rights reserved.",
+  "link43": {
+    "text": "Privacy policy",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link44": {
+    "text": "Terms of service",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link45": {
+    "text": "Cookie notice",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link46": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image2": {
+    "src": "/assets/img/placeholder.svg",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text60": "1 / 1",
+  "text61": "Chat with an agent"
+}
